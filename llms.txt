@@ -1,0 +1,86 @@
+# Pondside
+
+> Pondside is a budgeting app for Canadians, coming to Android. It works out what’s safe to spend each week, after your bills and savings. You log what you buy, and each purchase you log helps a loon chick named Loonie grow. There’s no account or bank login, and your budget stays on your phone.
+
+- Status: not released yet. People can sign up on the website to hear when it is out.
+- Platform: Android 8 and up. An iPhone version is planned.
+- Country: Canada
+- Website: https://getpondside.app/
+
+## How it works
+
+- Pondside takes your monthly income, subtracts bills and your savings goal, and shows one weekly amount that is safe to spend.
+- You log purchases yourself and mark each one as planned or impulse. Days with no spending count as checking in too.
+- Each purchase you log sends Loonie diving for a fish, and the points help Loonie grow from chick to adult in about a month of regular check-ins.
+- At the end of each week you decide where leftover money goes. If you overspent, you carry it forward or cover it from savings.
+- It follows the idea of paying yourself first: savings come out before spending. The app suggests 20% of income, and you can change it.
+- Pondside does not move money. You do that at your own bank.
+
+## Privacy
+
+- The app runs entirely on your phone and has no internet access.
+- It needs no account, email address or bank login.
+- It has no ads and no AI.
+
+## Who it suits
+
+- People in Canada who want one clear weekly number and a small daily habit.
+- It does not suit people who want purchases to sync from their bank automatically.
+
+## Questions and answers
+
+### What is Pondside?
+
+Pondside is a budgeting app for Canadians, coming to Android. It works out what’s safe to spend each week, after your bills and savings. You log what you buy, and each purchase you log helps a loon chick named Loonie grow. There’s no account or bank login, and your budget stays on your phone.
+
+### How is this different from other budgeting apps?
+
+Detailed budgeting apps give you more control and need more upkeep. Pondside gives you one weekly number, up to eight budgets, and a loon who reacts to how it’s going. If you want purchases to sync from your bank automatically, Pondside isn’t the right app for you.
+
+### Do I have to log every purchase myself?
+
+Yes, and that’s on purpose. Logging is a small commitment you make every day, and we think that’s what builds discipline with money. It takes a few taps, and it makes you notice what you’re spending while you can still change it. Some days it’ll feel like a chore. Showing up on those days is how the habit sticks, and Loonie will be there for it.
+
+### What happens if I overspend?
+
+Loonie looks worried until you’re back within budget. Loonie never gets sick or dies, and you never lose points. At the end of the week you can carry the difference forward or cover it from savings.
+
+### What if I miss a few days?
+
+Pick up where you left off. Your count of days in a row starts over, but your points and Loonie’s growth are safe. Expect a comment about where you’ve been.
+
+### How do you work out what I can spend?
+
+We take your monthly income, subtract your bills and savings goal, and turn the rest into a weekly amount. You can split it across up to eight budgets, such as groceries and eating out.
+
+### What if my income changes every month?
+
+Plan around what you expect to make this month. When extra money comes in, choose whether to save it or spend it this week.
+
+### Will it nag me?
+
+You’ll get one notification a day at most, and you can turn off each kind.
+
+### Will it try to sell me things?
+
+There are no ads, and we don’t sell your data. You can’t pay to speed up Loonie either.
+
+### When can I get it?
+
+Pondside isn’t out yet. Sign up and we’ll email you when it’s ready to download.
+
+### Which phones does it work on?
+
+Android 8 and up, in Canada. We’re planning an iPhone version.
+
+### What if I lose my phone?
+
+Restore your budget from a backup file, which you can save wherever you like. The file has no password, so keep it somewhere safe. Android’s own backup may also include Pondside, depending on your settings.
+
+### What happens once Loonie is grown?
+
+There’s more to do on the pond if you’d like, and we’d rather not spoil it. Your budget works the same either way.
+
+### Is this financial advice?
+
+No. You make the plan, and Pondside helps you follow it. Loonie is a bird.

@@ -1,0 +1,13 @@
+name: Tell search engines
+# After each site update, IndexNow lets Bing and other search engines know.
+on:
+  page_build:
+  workflow_dispatch:
+permissions: {}
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          curl -sSf --retry 3 "https://getpondside.app/155418a84cb2f19343c32e2828249b6c.txt" | grep -qx "155418a84cb2f19343c32e2828249b6c"
+          curl -sSf --retry 3 "https://api.indexnow.org/indexnow?url=https://getpondside.app/&key=155418a84cb2f19343c32e2828249b6c"
