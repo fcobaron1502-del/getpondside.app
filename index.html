@@ -175,6 +175,7 @@
       <li><b>We have no data to sell</b>Your numbers never reach us. The app has no ads and no AI.</li>
       <li><b>Your backup is yours to keep</b>Save a copy of your budget wherever you like, and restore it on a new phone.</li>
     </ul>
+    <p class="web" id="webPrivacy">This website is separate from the app. It counts visits with Google Analytics only if you allow it, and you can <button type="button" data-count-open>change your choice</button> at any time.</p>
     <a class="btn" data-signup href="#get">Notify me at release</a>
   </div>
 </section>
@@ -211,6 +212,11 @@
   </div>
   <footer><span>Pondside. Raise a loon by raising your savings.</span><a href="#faq">Questions</a><a href="#private">Privacy</a><a href="#top">Back to the top</a></footer>
 </section>
+<section class="count" id="count" aria-label="Website visit counting" hidden>
+  <p><b>May we count your visit?</b> Google Analytics cookies would show us how people find this website. The app has no tracking.</p>
+  <div><button type="button" data-count="no">No thanks</button><button type="button" data-count="yes">Allow</button></div>
+</section>
 <script src="app.js"></script>
+<script src="analytics.js"></script>
 </body>
 </html>

@@ -207,3 +207,12 @@ footer{position:relative;z-index:1;display:flex;flex-wrap:wrap;gap:6px 26px;widt
 
 /* large backgrounds load as they come near */
 .js :is(.week,.peek,.join):not(.near){background-image:none}
+
+/* asking before counting visits */
+.web{margin-top:26px;max-width:64ch;color:#dbe9e4;font-size:16px}
+.web button{font:inherit;color:#f2cf7c;background:none;border:0;padding:4px 0;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.count{position:fixed;z-index:20;left:16px;bottom:16px;width:min(410px,100% - 32px);padding:18px 20px;border-radius:var(--card);background:var(--paper);color:var(--ink);box-shadow:0 0 0 1.5px var(--line),0 14px 34px #10263d3d;font-size:15px;line-height:1.45}
+.count[hidden]{display:none}.count b{display:block;font:700 19px/1.3 var(--head);margin-bottom:3px}
+.count div{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.count button{min-height:46px;font:800 15px var(--body,Nunito,sans-serif);color:var(--primary);background:none;border:2px solid var(--primary);border-radius:var(--hand);cursor:pointer}
+.count button:hover{background:var(--tint)}
