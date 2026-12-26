@@ -1,0 +1,21 @@
+/* Money tips pages */
+.bar{padding:14px 0}.bar nav{display:flex;align-items:center;gap:22px}.bar .brand{font-size:26px;text-decoration:none;margin-right:auto}.bar a:not(.btn):not(.brand){padding:10px 0;text-underline-offset:5px}
+.band{height:clamp(130px,20vw,250px);background:url(/img/day-scene.webp) 50% 46%/cover}.band.sunset{background-image:url(/img/sunset-scene.webp)}.band.night{background-image:url(/img/night-scene.webp)}
+.blog main>*{width:min(680px,100% - 40px);margin-inline:auto}
+article{padding-top:clamp(28px,5vw,52px)}
+article .kind{font-size:15px;color:var(--soft);margin-bottom:10px}
+.blog h1{font-size:clamp(32px,5vw,50px);line-height:1.1}
+article>h2{font-size:clamp(24px,3vw,30px);margin-top:36px}
+article>p,article>ul:not(.posts),article>ol{margin-top:14px;font-size:18px}.first{font-size:20px!important;margin-top:20px!important}
+article>ul:not(.posts),article>ol{padding-left:26px}article>ul:not(.posts) li,article>ol li{margin-top:7px}
+article a{color:var(--primary);text-underline-offset:3px}
+.say{display:grid;grid-template-columns:190px 1fr;gap:26px;align-items:end;margin-top:48px;padding:28px;border-radius:var(--card);background:var(--tint)}
+.say h2{font-size:26px}.say .who{font-size:15px;color:var(--soft);margin:4px 0 14px}.say .bubble{position:relative;margin:0;font-size:18px;line-height:1.5;padding:16px 20px}
+.say .bubble::after{right:auto;left:-9px;bottom:26px;transform:scaleX(-1)}
+.src{margin-top:40px;padding-top:22px;border-top:1.5px solid var(--line);font-size:15px;color:var(--soft)}.src h2{font-size:20px;color:var(--ink)}.src ul{padding-left:20px;margin:8px 0 14px}.src li{margin-top:5px}
+.legal{margin-top:26px;padding:20px 22px;border:1.5px solid var(--line);border-radius:var(--card);font-size:15px;line-height:1.5}.legal h2{font-size:19px;margin-bottom:4px}
+.cta{margin:52px 0;padding:32px 28px;border-radius:var(--card);background:#21504a;color:#fff8ea;text-align:center}.cta h2{font-size:28px}.cta p{margin:8px auto 20px;max-width:42ch}.cta .btn{background:#f2cf7c;color:#22343a}
+.posts{list-style:none;margin-top:14px}.posts li{padding:20px 0;border-top:1.5px solid var(--line)}.posts h2{font-size:clamp(23px,3vw,28px)}.posts p{margin-top:6px;color:var(--soft)}.posts a{text-decoration-thickness:1.5px;text-underline-offset:4px}
+aside>h2{font-size:26px}.list{padding-bottom:50px}
+.blog footer{margin-top:40px;border-top:1.5px solid var(--line)}.blog footer button{padding:10px 0;text-decoration:underline;text-underline-offset:4px}
+@media(max-width:600px){.say{grid-template-columns:1fr;gap:18px;padding:24px 20px}.say img{width:150px;order:2;margin-left:8px}.say .bubble::after{left:62px;bottom:-14px;transform:rotate(100deg)}.bar nav{gap:16px}.bar .brand{font-size:23px}}
