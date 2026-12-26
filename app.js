@@ -1,6 +1,6 @@
 {
 // Paste the address of the release sign-up form here. Every "Notify me" button then opens it.
-const SIGNUP_URL = '';
+const SIGNUP_URL = 'https://forms.gle/6MeSobmmCdVMQHGQ9';
 
 const $ = id => document.getElementById(id);
 const root = document.documentElement;
